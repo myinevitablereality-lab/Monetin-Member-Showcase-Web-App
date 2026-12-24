@@ -1,0 +1,61 @@
+/* Arah A: Ruang Pamer */
+:root{--serif:"Playfair",Georgia,serif;--sans:"Figtree",system-ui,sans-serif;--tilt:12}
+body{background:linear-gradient(180deg,#1c3d28 0,#17331f 1200px,#11271a 2600px)}
+.pembuka{position:relative;min-height:min(92svh,860px);display:flex;flex-direction:column;justify-content:center;overflow:clip;padding:120px 0 40px}
+.panggung{position:absolute;inset:-30px 0 0;-webkit-mask:linear-gradient(#000 72%,transparent);mask:linear-gradient(#000 72%,transparent)}
+.panggung img{width:100%;height:calc(100% + 40px);object-fit:cover;object-position:88% 60%}
+.pembuka .dalam{position:relative;z-index:1}
+.teks{max-width:min(44%,540px)}.teks form{max-width:430px}
+h1{font-size:clamp(44px,5.3vw,78px);line-height:1.02;letter-spacing:-.012em;margin:18px 0 22px}
+.sub{font-size:18px;max-width:42ch;color:#dbe5dc}
+.cari{margin-top:32px;background:rgba(17,39,26,.78);border-radius:12px;padding:0 10px 0 20px;box-shadow:0 18px 40px -18px rgba(5,16,9,.8)}
+.cari:focus-within{box-shadow:0 0 0 2px var(--emas)}
+.kategori{background:linear-gradient(rgba(24,54,34,.97) 80%,rgba(24,54,34,0))}
+section{padding-block:clamp(52px,7vw,104px)}
+section h2{font-size:clamp(34px,4.2vw,58px);line-height:1.05;letter-spacing:-.01em}
+.judul{display:flex;justify-content:space-between;align-items:end;gap:20px 60px;flex-wrap:wrap;margin-bottom:clamp(28px,4vw,52px)}
+.judul p{max-width:40ch}
+.karya,.video,.orang{border-radius:14px}
+.karya{background:var(--zamrud);box-shadow:0 30px 50px -30px rgba(4,14,8,.85)}
+.karya .gbr{border-radius:14px 14px 0 0}
+.karya .gbr::before{content:"";position:absolute;z-index:1;inset:auto 0 0;height:34%;background:linear-gradient(transparent,var(--zamrud))}
+.isi{padding:2px 20px 20px}
+.nm{font-size:25px;margin:5px 0 7px}
+.rk{font-size:15.5px;line-height:1.45;color:#dbe5dc}
+.kk{margin-top:16px}
+.baru{top:14px;left:14px;border-radius:6px}
+#unggulan .grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:36px 28px;padding-bottom:70px}
+#unggulan .karya{top:0}
+#unggulan .karya:nth-child(3n+1){margin-top:56px;margin-bottom:-56px}
+#unggulan .karya:nth-child(3n+3){margin-top:104px;margin-bottom:-104px}
+#unggulan{padding-bottom:clamp(80px,10vw,150px)}
+#demo .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 28px}
+.video .gbr{border-radius:14px}
+.video h3{font-size:25px;line-height:1.15;margin:16px 0 4px}
+.durasi{border-radius:6px}
+.deret{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px}
+.orang .gbr{border-radius:14px;margin-bottom:14px}
+.orang h3{font-size:21px;line-height:1.15;margin-bottom:5px}
+.orang p{font-size:15px;line-height:1.4}.orang .jml{color:var(--emas);font-weight:600;margin-top:6px}
+footer{background:var(--pinus);padding:clamp(60px,8vw,110px) 0 90px}
+.ajak{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:30px 60px;align-items:end;padding-bottom:64px}
+.ajak h2{font-size:clamp(40px,6vw,84px);line-height:1}
+.ajak p{margin-bottom:22px;font-size:17px;max-width:44ch}
+.tombol{border-radius:10px}
+.bawah{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px 60px;align-items:center}
+.pesan{border-radius:10px}
+@media(max-width:1120px){
+ .pembuka{min-height:0;padding:0 0 10px;flex-direction:column-reverse}
+ .panggung{position:relative;inset:auto;height:54vw;margin-top:-20px;-webkit-mask:linear-gradient(transparent,#000 24%,#000 80%,transparent);mask:linear-gradient(transparent,#000 24%,#000 80%,transparent)}
+ .panggung img{height:100%;object-position:100% 60%}
+ .teks{max-width:640px;padding-top:112px}.teks form{max-width:none}
+}
+@media(max-width:1000px){.deret{grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 18px}#unggulan .grid{gap:28px 18px}}
+@media(max-width:700px){
+ .panggung{height:clamp(300px,88vw,400px);margin-top:-14px}.panggung img{object-position:50% 70%}.teks{max-width:none;padding-top:86px}
+ h1{font-size:clamp(40px,11.4vw,52px);margin:12px 0 14px}.sub{font-size:17px}.cari{margin-top:22px}
+ #unggulan .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px 12px;padding-bottom:30px}
+ #unggulan .karya:nth-child(n){margin:0}#unggulan .karya:nth-child(even){margin-top:34px;margin-bottom:-34px}
+ .isi{padding:2px 13px 15px}.nm{font-size:20px}.rk{font-size:14.5px}.kk{margin-top:10px}.baru{top:10px;left:10px}
+ #demo .grid{grid-template-columns:minmax(0,1fr)}.deret{grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 14px}.ajak{grid-template-columns:minmax(0,1fr)}
+}

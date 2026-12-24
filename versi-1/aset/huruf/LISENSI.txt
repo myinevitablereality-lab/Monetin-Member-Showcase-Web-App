@@ -1,0 +1,7 @@
+Semua huruf di folder ini berlisensi SIL Open Font License 1.1 (https://openfontlicense.org).
+Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader) Newsreader-Italic[opsz,wght].ttf: Copyright 2020 The Newsreader Project Authors (http://github.com/productiontype/Newsreader)
+Copyright 2005 The Playfair Project Authors (https://github.com/clauseggers/Playfair) Playfair-Italic[opsz,wdth,wght].ttf: Copyright 2005 The Playfair Project Authors (https://github.com/googlefonts/Playfair)
+Copyright 2020 The Brygada 1918 Project Authors (https://github.com/kosmynkab/Brygada-1918) Brygada1918-Italic[wght].ttf: Copyright 2020 The Brygada 1918 Project Authors (https://github.com/kosmynkab/Brygada-1918)
+Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree) Figtree-Italic[wght].ttf: Copyright 2022 The Figtree Project Authors (https://github.com/erikdkennedy/figtree)
+Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans) InstrumentSans-Italic[wdth,wght].ttf: Copyright 2022 The Instrument Sans Project Authors (https://github.com/Instrument/instrument-sans)
+Copyright 2021 The Hanken Grotesk Project Authors (https://github.com/marcologous/hanken-grotesk) HankenGrotesk-Italic[wght].ttf: Copyright 2021 The Hanken Grotesk Project Authors (https://github.com/marcologous/hanken-grotesk)

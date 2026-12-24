@@ -1,0 +1,60 @@
+/* Arah C: Lemari Kurasi */
+:root{--serif:"Brygada 1918",Georgia,serif;--sans:"Hanken Grotesk",system-ui,sans-serif;--tilt:5;--lebar:1280px;--kayu:#1a3824}
+body{background:var(--pinus)}
+.kepala{position:relative;background:var(--pinus)}
+.kepala .dalam,.kategori .dalam{width:min(100% - 2*var(--tepi),1560px)}
+.pembuka{position:relative;max-width:1720px;margin-inline:auto}
+.rak{position:relative}
+.rak>picture img{width:100%;height:auto}
+.relung{position:absolute;display:block}
+.relung::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 0,rgba(255,235,185,.42),transparent 72%);mix-blend-mode:soft-light;opacity:0;transition:opacity .35s}
+.relung:hover::before,.relung:focus-visible::before{opacity:1}
+.relung span{position:absolute;left:8px;right:8px;bottom:8px;background:var(--gading);color:var(--pinus);font-size:14px;font-weight:600;line-height:1.25;padding:9px 11px;opacity:0;transform:translateY(6px);transition:opacity .25s,transform .25s}
+.relung span b{display:block;font-weight:500}
+.relung:hover span,.relung:focus-visible span{opacity:1;transform:none}
+.teks{position:absolute;z-index:2;pointer-events:none;left:21.5%;right:21.5%;top:3%;height:61%;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 2.5%}
+h1{font-size:clamp(38px,4.7vw,80px);line-height:1.03;letter-spacing:-.018em;margin:14px 0 16px}
+.sub{font-size:clamp(16px,1.25vw,19px);max-width:46ch;color:#dbe5dc}
+.teks form{pointer-events:auto;width:min(100%,520px);margin-top:clamp(14px,2vw,28px)}
+.cari{border:1px solid rgba(213,201,123,.65);background:rgba(17,39,26,.7);padding:0 8px 0 18px}
+.cari input{height:54px}
+.cari:focus-within{border-color:var(--emas);box-shadow:0 0 0 1px var(--emas)}
+.kabar{margin-top:6px}
+.kategori{background:var(--pinus)}.kapsul{justify-content:safe center}
+section{padding-block:clamp(52px,7vw,104px)}
+section h2{font-size:clamp(34px,4.4vw,62px);line-height:1.04;letter-spacing:-.015em}
+.judul{text-align:center;margin-bottom:clamp(30px,4vw,56px)}.judul p{max-width:46ch;margin:12px auto 0}
+/* relung kartu: bingkai rak, lampu menyala saat didekati */
+.gbr{border:9px solid var(--kayu);border-bottom-width:14px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.3)}
+.gbr img{filter:brightness(.86);transition:filter .4s}
+.gbr::before{content:"";position:absolute;z-index:1;inset:0;background:radial-gradient(ellipse 80% 62% at 50% -6%,rgba(255,236,190,.5),transparent);mix-blend-mode:soft-light;opacity:.35;transition:opacity .4s}
+a:hover>.gbr img,a:focus-visible>.gbr img{filter:brightness(1.12)}a:hover>.gbr::before{opacity:1}
+.isi{padding:15px 4px 0}.nm{font-size:25px;letter-spacing:-.008em;margin:4px 0 5px}.rk{font-size:15.5px;line-height:1.45}.kk{margin-top:10px}
+.baru{top:0;right:0}
+#unggulan{background:linear-gradient(var(--pinus),var(--hutan) 30%,var(--hutan) 75%,var(--pinus))}
+#unggulan .dalam{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0 24px}
+#unggulan .judul{text-align:left;grid-column:1;grid-row:1;margin:0;padding-right:10px}#unggulan .judul p{margin:16px 0 0}
+#unggulan .grid{display:contents}
+#unggulan .karya{margin-bottom:46px}
+#unggulan .karya:nth-child(1){margin-top:0}#unggulan .karya:nth-child(2){margin-top:64px}#unggulan .karya:nth-child(3){margin-top:128px}
+#unggulan .karya:nth-child(4){margin-top:-150px;grid-column:1}#unggulan .karya:nth-child(5){margin-top:0}#unggulan .karya:nth-child(6){margin-top:64px}
+#unggulan .semua{grid-column:4;align-self:end;margin-bottom:46px;padding-left:4px}.semua p{margin-bottom:8px}.semua button{display:flex;justify-content:space-between;width:100%;min-height:48px;align-items:center;border-top:1px solid var(--garis);font-family:var(--serif);font-size:21px;color:var(--emas);text-align:left}.semua button:hover{border-color:var(--emas)}.semua span{font:500 15px var(--sans);color:var(--sage)}
+#demo .grid{gap:30px 20px}
+.video h3{font-size:21px;line-height:1.18;margin:14px 0 3px;padding-inline:4px}.video p{padding-inline:4px;font-size:15px}
+.video .putar{width:46px;height:46px}.durasi{right:0;bottom:0}
+.deret{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:20px}
+.orang{text-align:center}.orang .gbr{border-radius:999px 999px 0 0}.orang h3{font-size:22px;line-height:1.12;margin:14px 0 5px}.orang p{font-size:15px;line-height:1.4}.orang .jml{color:var(--emas);font-weight:600;margin-top:5px}
+footer{background:var(--hutan);padding:clamp(56px,7vw,100px) 0 84px;border-top:14px solid var(--kayu)}
+.ajak{text-align:center;max-width:760px;margin:0 auto clamp(48px,6vw,84px)}
+.ajak h2{font-size:clamp(42px,6.2vw,84px);line-height:1;letter-spacing:-.02em}.ajak p{font-size:18px;margin:20px auto 26px;max-width:46ch}
+.bawah{display:flex;flex-wrap:wrap;justify-content:space-between;gap:14px 60px;align-items:center}
+@media(max-width:1000px){.deret{grid-template-columns:repeat(3,minmax(0,1fr));gap:34px 18px}#demo .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #unggulan .dalam{grid-template-columns:repeat(3,minmax(0,1fr))}#unggulan .judul{grid-column:1/-1;grid-row:auto;margin-bottom:36px}#unggulan .karya:nth-child(3n+1){margin-top:0;grid-column:auto}#unggulan .karya:nth-child(3n+2){margin-top:40px;margin-bottom:6px}#unggulan .karya:nth-child(3n){margin-top:80px;margin-bottom:-34px}#unggulan .semua{grid-column:1/-1;margin:50px 0 0}}
+@media(max-width:860px){.teks{position:static;height:auto;padding:14px var(--tepi) 24px;align-items:flex-start;text-align:left}h1{font-size:clamp(40px,11.4vw,58px)}.sub{font-size:17px}.teks form{width:100%}.kapsul{justify-content:flex-start}}
+@media(max-width:700px){
+ #unggulan .dalam{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}#unggulan .karya:nth-child(n){margin:0 0 30px}#unggulan .karya:nth-child(even){margin:36px 0 -6px}#unggulan .semua{margin-top:30px}
+ .gbr{border-width:6px;border-bottom-width:9px}.isi{padding:12px 2px 0}.nm{font-size:21px}.rk{font-size:14.5px}
+ .judul{text-align:left}.judul p{margin-left:0}
+ #demo .grid{grid-template-columns:minmax(0,1fr)}.video h3{font-size:23px}.deret{grid-template-columns:repeat(2,minmax(0,1fr));gap:30px 14px}
+ .relung span{font-size:13px;padding:7px 8px;left:4px;right:4px;bottom:4px}.ajak{text-align:left}.ajak p{margin-inline:0}
+}

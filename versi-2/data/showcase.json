@@ -1,0 +1,543 @@
+{
+  "catatan": "Semua karya, kreator, harga, dan tautan di file ini adalah contoh. Ganti dengan data member asli.",
+  "situs": {
+    "nama": "Monetin Showcase",
+    "formulirKarya": "https://docs.google.com/forms/d/e/1FAIpQLSccDeGV3WkZdu2bOQ3-gMwNzSwj5t2oAch-5s37lUF2TKSMIQ/viewform",
+    "keterangan": "formulirKarya diisi link Google Form. Selama kosong, tombol \"Pajang karyamu di sini\" membuka halaman persiapan."
+  },
+  "kategori": [
+    {
+      "id": "produk-digital",
+      "nama": "Produk Digital",
+      "ringkas": "Berkas yang bisa langsung diunduh dan dipakai."
+    },
+    {
+      "id": "jasa",
+      "nama": "Jasa",
+      "ringkas": "Dikerjakan langsung oleh kreatornya untuk kebutuhanmu."
+    },
+    {
+      "id": "template",
+      "nama": "Template",
+      "ringkas": "Tinggal diisi, tidak perlu mulai dari nol."
+    },
+    {
+      "id": "kelas-konten",
+      "nama": "Kelas & Konten",
+      "ringkas": "Belajar dari kreator yang mengerjakannya setiap hari."
+    },
+    {
+      "id": "ai-tools",
+      "nama": "AI Tools",
+      "ringkas": "Alat kecil yang membantu satu pekerjaan berulang."
+    }
+  ],
+  "kreator": [
+    {
+      "id": "laras",
+      "nama": "Laras Widyani",
+      "foto": "k1.webp",
+      "keahlian": "Pencatatan usaha rumahan",
+      "keahlianLengkap": [
+        "Pembukuan sederhana",
+        "Google Sheets",
+        "Perencanaan belanja"
+      ],
+      "bio": "Tujuh tahun mengurus kas warung keluarga sebelum merapikan caranya menjadi lembar kerja yang bisa dipakai siapa saja.",
+      "kontak": {
+        "email": "laras@example.com",
+        "situs": "https://example.com/?kreator=laras"
+      }
+    },
+    {
+      "id": "bima",
+      "nama": "Bima Santoso",
+      "foto": "k2.webp",
+      "keahlian": "Halaman jualan untuk usaha kecil",
+      "keahlianLengkap": [
+        "Desain web",
+        "Halaman jualan",
+        "Tulisan produk"
+      ],
+      "bio": "Membuat halaman web yang pendek, cepat dibuka, dan jelas tombol pesannya.",
+      "kontak": {
+        "email": "bima@example.com",
+        "situs": "https://example.com/?kreator=bima"
+      }
+    },
+    {
+      "id": "nadia",
+      "nama": "Nadia Rahmi",
+      "foto": "k3.webp",
+      "keahlian": "Foto dan video produk",
+      "keahlianLengkap": [
+        "Foto produk",
+        "Video pendek",
+        "Naskah konten"
+      ],
+      "bio": "Memotret makanan dan kerajinan dengan cahaya jendela, lalu mengajarkan caranya tanpa alat mahal.",
+      "kontak": {
+        "email": "nadia@example.com",
+        "situs": "https://example.com/?kreator=nadia"
+      }
+    },
+    {
+      "id": "galih",
+      "nama": "Galih Pratama",
+      "foto": "k4.webp",
+      "keahlian": "Identitas visual dan ikon",
+      "keahlianLengkap": [
+        "Logo",
+        "Kemasan",
+        "Ikon"
+      ],
+      "bio": "Menggambar tanda yang masih terbaca di stiker gelas paling kecil.",
+      "kontak": {
+        "email": "galih@example.com",
+        "situs": "https://example.com/?kreator=galih"
+      }
+    },
+    {
+      "id": "sekar",
+      "nama": "Sekar Ayu",
+      "foto": "k5.webp",
+      "keahlian": "Cerita anak dan undangan",
+      "keahlianLengkap": [
+        "Penulisan cerita",
+        "Rekaman suara",
+        "Desain undangan"
+      ],
+      "bio": "Menulis dan merekam cerita pengantar tidur, sesekali merancang undangan untuk orang-orang terdekat.",
+      "kontak": {
+        "email": "sekar@example.com",
+        "situs": "https://example.com/?kreator=sekar"
+      }
+    },
+    {
+      "id": "yusuf",
+      "nama": "Yusuf Hakim",
+      "foto": "k6.webp",
+      "keahlian": "Alat bantu AI dan presentasi",
+      "keahlianLengkap": [
+        "Rancangan prompt",
+        "Otomasi balasan",
+        "Presentasi"
+      ],
+      "bio": "Merancang alat kecil yang mengerjakan satu hal berulang dengan benar.",
+      "kontak": {
+        "email": "yusuf@example.com",
+        "situs": "https://example.com/?kreator=yusuf"
+      }
+    }
+  ],
+  "karya": [
+    {
+      "id": "lapak-satu-halaman",
+      "nama": "Lapak Satu Halaman",
+      "ringkas": "Halaman toko siap isi untuk jualan dari rumah.",
+      "kategori": "template",
+      "harga": 149000,
+      "kreator": "bima",
+      "rilis": "2026-10-06",
+      "unggulan": true,
+      "gambar": "lapak.webp",
+      "masalah": "Foto produk, harga, dan cara pesan tercecer di banyak chat, sehingga pembeli harus bertanya berulang kali.",
+      "untuk": "Penjual rumahan yang punya 3 sampai 20 produk dan belum punya situs.",
+      "didapat": [
+        "Template satu halaman yang tinggal diisi",
+        "Tombol pesan ke WhatsApp",
+        "Panduan memasang dalam satu sore"
+      ],
+      "aksi": {
+        "label": "Beli",
+        "url": "https://example.com/?karya=lapak-satu-halaman"
+      },
+      "kataKunci": [
+        "toko online",
+        "website",
+        "jualan",
+        "umkm",
+        "landing page"
+      ],
+      "galeri": [
+        "lapak-2.webp",
+        "lapak-3.webp"
+      ],
+      "video": {
+        "judul": "Mengisi lapak pertama dalam satu sore",
+        "durasi": "0:17",
+        "berkas": "lapak.mp4",
+        "sampul": "video-lapak.webp"
+      }
+    },
+    {
+      "id": "dongeng-sebelum-tidur",
+      "nama": "Dongeng Sebelum Tidur",
+      "ringkas": "Sepuluh cerita suara untuk menemani anak terlelap.",
+      "kategori": "produk-digital",
+      "harga": 59000,
+      "kreator": "sekar",
+      "rilis": "2026-09-18",
+      "unggulan": true,
+      "gambar": "dongeng.webp",
+      "masalah": "Orang tua kehabisan cerita di penghujung hari, sementara layar justru membuat anak makin terjaga.",
+      "untuk": "Orang tua dengan anak usia 3 sampai 7 tahun.",
+      "didapat": [
+        "Sepuluh berkas suara, masing-masing sekitar delapan menit",
+        "Naskah cerita untuk dibaca sendiri",
+        "Lembar mewarnai"
+      ],
+      "aksi": {
+        "label": "Beli",
+        "url": "https://example.com/?karya=dongeng-sebelum-tidur"
+      },
+      "kataKunci": [
+        "audio",
+        "cerita anak",
+        "parenting"
+      ],
+      "galeri": [
+        "dongeng-2.webp",
+        "dongeng-3.webp"
+      ]
+    },
+    {
+      "id": "memotret-dekat-jendela",
+      "nama": "Memotret di Dekat Jendela",
+      "ringkas": "Kelas foto produk dengan cahaya matahari dan ponsel.",
+      "kategori": "kelas-konten",
+      "harga": 199000,
+      "kreator": "nadia",
+      "rilis": "2026-08-22",
+      "unggulan": true,
+      "gambar": "kamera.webp",
+      "masalah": "Foto produk gelap dan kekuningan karena diambil malam hari di bawah lampu kamar.",
+      "untuk": "Penjual makanan dan kerajinan yang memotret sendiri.",
+      "didapat": [
+        "Enam pelajaran video",
+        "Daftar periksa sebelum memotret",
+        "Dua belas contoh tata letak"
+      ],
+      "aksi": {
+        "label": "Beli",
+        "url": "https://example.com/?karya=memotret-dekat-jendela"
+      },
+      "kataKunci": [
+        "fotografi",
+        "foto produk",
+        "kelas",
+        "ponsel"
+      ],
+      "galeri": [
+        "kamera-2.webp",
+        "kamera-3.webp"
+      ]
+    },
+    {
+      "id": "wajah-kedai",
+      "nama": "Wajah Kedai",
+      "ringkas": "Logo, gelas, dan kemasan yang serasi untuk kedai baru.",
+      "kategori": "jasa",
+      "harga": 1250000,
+      "kreator": "galih",
+      "rilis": "2026-09-02",
+      "unggulan": true,
+      "gambar": "kedai.webp",
+      "masalah": "Papan nama, gelas, dan kemasan dibuat terpisah, sehingga kedai sulit diingat.",
+      "untuk": "Pemilik kedai yang akan buka atau baru berganti nama.",
+      "didapat": [
+        "Logo utama dan versi kecil",
+        "Desain gelas, tas, dan kartu",
+        "Berkas siap cetak"
+      ],
+      "aksi": {
+        "label": "Hubungi Kreator",
+        "url": "https://example.com/?karya=wajah-kedai"
+      },
+      "kataKunci": [
+        "branding",
+        "logo",
+        "kopi",
+        "kemasan"
+      ],
+      "galeri": [
+        "kedai-2.webp",
+        "kedai-3.webp"
+      ]
+    },
+    {
+      "id": "buku-kas-warung",
+      "nama": "Buku Kas Warung",
+      "ringkas": "Lembar kerja untuk mencatat uang masuk dan keluar.",
+      "kategori": "template",
+      "harga": 0,
+      "kreator": "laras",
+      "rilis": "2026-07-15",
+      "unggulan": true,
+      "gambar": "kas.webp",
+      "masalah": "Uang belanja rumah dan uang warung bercampur, jadi untung sebenarnya tidak pernah jelas.",
+      "untuk": "Pemilik warung dan usaha rumahan yang mencatat sendiri.",
+      "didapat": [
+        "Lembar kerja Google Sheets",
+        "Rekap bulanan otomatis",
+        "Contoh pengisian satu minggu"
+      ],
+      "aksi": {
+        "label": "Coba Demo",
+        "url": "https://example.com/?karya=buku-kas-warung"
+      },
+      "kataKunci": [
+        "keuangan",
+        "pembukuan",
+        "spreadsheet",
+        "excel",
+        "umkm"
+      ],
+      "galeri": [
+        "kas-2.webp",
+        "kas-3.webp"
+      ],
+      "video": {
+        "judul": "Mencatat kas warung seharian",
+        "durasi": "0:17",
+        "berkas": "kas.mp4",
+        "sampul": "video-kas.webp"
+      }
+    },
+    {
+      "id": "balas-ramah",
+      "nama": "Balas Ramah",
+      "ringkas": "Asisten AI yang menyiapkan jawaban untuk chat pembeli.",
+      "kategori": "ai-tools",
+      "harga": 89000,
+      "kreator": "yusuf",
+      "rilis": "2026-10-20",
+      "unggulan": true,
+      "gambar": "balas.webp",
+      "masalah": "Pertanyaan yang sama datang puluhan kali sehari dan balasan terlambat saat toko sedang ramai.",
+      "untuk": "Admin toko yang menjawab chat seorang diri.",
+      "didapat": [
+        "Alat penyusun balasan",
+        "Tiga puluh contoh jawaban",
+        "Panduan menyesuaikan gaya bicara"
+      ],
+      "aksi": {
+        "label": "Coba Demo",
+        "url": "https://example.com/?karya=balas-ramah"
+      },
+      "kataKunci": [
+        "chat",
+        "admin",
+        "whatsapp",
+        "customer service",
+        "chatbot"
+      ],
+      "galeri": [
+        "balas-2.webp",
+        "balas-3.webp"
+      ],
+      "video": {
+        "judul": "Menjawab chat saat toko sedang ramai",
+        "durasi": "0:16",
+        "berkas": "balas.mp4",
+        "sampul": "video-balas.webp"
+      }
+    },
+    {
+      "id": "naskah-tiga-puluh-detik",
+      "nama": "Naskah 30 Detik",
+      "ringkas": "Alat AI yang mengubah ide menjadi naskah video pendek.",
+      "kategori": "ai-tools",
+      "harga": 0,
+      "kreator": "nadia",
+      "rilis": "2026-12-18",
+      "unggulan": false,
+      "gambar": "naskah.webp",
+      "masalah": "Ide video banyak, tetapi berhenti di catatan karena tidak tahu kalimat pembukanya.",
+      "untuk": "Kreator dan penjual yang membuat video sendiri.",
+      "didapat": [
+        "Penyusun naskah per adegan",
+        "Dua puluh pola pembuka",
+        "Lembar rencana rekaman"
+      ],
+      "aksi": {
+        "label": "Coba Demo",
+        "url": "https://example.com/?karya=naskah-tiga-puluh-detik"
+      },
+      "kataKunci": [
+        "reels",
+        "video",
+        "konten",
+        "script"
+      ],
+      "galeri": [
+        "naskah-2.webp",
+        "naskah-3.webp"
+      ],
+      "video": {
+        "judul": "Dari ide ke naskah tanpa halaman kosong",
+        "durasi": "0:16",
+        "berkas": "naskah.mp4",
+        "sampul": "video-naskah.webp"
+      }
+    },
+    {
+      "id": "ikon-pasar-pagi",
+      "nama": "Ikon Pasar Pagi",
+      "ringkas": "Paket ikon bahan dapur untuk menu, label, dan aplikasi.",
+      "kategori": "produk-digital",
+      "harga": 75000,
+      "kreator": "galih",
+      "rilis": "2026-12-15",
+      "unggulan": false,
+      "gambar": "ikon.webp",
+      "masalah": "Ikon makanan yang beredar jarang memuat bahan dapur Indonesia dan gayanya tidak seragam.",
+      "untuk": "Desainer menu, pemilik katering, dan pembuat aplikasi resep.",
+      "didapat": [
+        "Enam puluh ikon berwarna",
+        "Berkas SVG dan PNG",
+        "Izin pakai untuk usaha"
+      ],
+      "aksi": {
+        "label": "Beli",
+        "url": "https://example.com/?karya=ikon-pasar-pagi"
+      },
+      "kataKunci": [
+        "icon",
+        "ilustrasi",
+        "makanan",
+        "svg"
+      ],
+      "galeri": [
+        "ikon-2.webp",
+        "ikon-3.webp"
+      ]
+    },
+    {
+      "id": "halaman-jualan-seminggu",
+      "nama": "Halaman Jualan Seminggu",
+      "ringkas": "Jasa membuat halaman jualan yang selesai dalam tujuh hari.",
+      "kategori": "jasa",
+      "harga": 1800000,
+      "kreator": "bima",
+      "rilis": "2026-12-10",
+      "unggulan": false,
+      "gambar": "halaman.webp",
+      "masalah": "Produk siap dijual, tetapi pembuatan halamannya tertunda berbulan-bulan.",
+      "untuk": "Pemilik usaha yang sudah punya produk dan foto.",
+      "didapat": [
+        "Satu halaman jualan lengkap",
+        "Tulisan produk",
+        "Dua kali perbaikan"
+      ],
+      "aksi": {
+        "label": "Hubungi Kreator",
+        "url": "https://example.com/?karya=halaman-jualan-seminggu"
+      },
+      "kataKunci": [
+        "website",
+        "landing page",
+        "desain web"
+      ],
+      "galeri": [
+        "halaman-2.webp",
+        "halaman-3.webp"
+      ]
+    },
+    {
+      "id": "dapur-sepekan",
+      "nama": "Dapur Sepekan",
+      "ringkas": "Kalender menu dan daftar belanja untuk enam hari masak.",
+      "kategori": "produk-digital",
+      "harga": 45000,
+      "kreator": "laras",
+      "rilis": "2026-12-04",
+      "unggulan": false,
+      "gambar": "dapur.webp",
+      "masalah": "Bingung mau masak apa setiap sore dan bahan di kulkas sering terbuang.",
+      "untuk": "Keluarga yang memasak sendiri di hari kerja.",
+      "didapat": [
+        "Dua belas pekan menu",
+        "Daftar belanja siap cetak",
+        "Halaman kosong untuk menu sendiri"
+      ],
+      "aksi": {
+        "label": "Beli",
+        "url": "https://example.com/?karya=dapur-sepekan"
+      },
+      "kataKunci": [
+        "planner",
+        "resep",
+        "masak",
+        "cetak"
+      ],
+      "galeri": [
+        "dapur-2.webp",
+        "dapur-3.webp"
+      ]
+    },
+    {
+      "id": "undangan-taman",
+      "nama": "Undangan Taman",
+      "ringkas": "Undangan digital dan cetak dengan jendela lengkung.",
+      "kategori": "template",
+      "harga": 95000,
+      "kreator": "sekar",
+      "rilis": "2026-11-12",
+      "unggulan": false,
+      "gambar": "undangan.webp",
+      "masalah": "Undangan digital dan undangan cetak sering terlihat seperti dua acara yang berbeda.",
+      "untuk": "Calon pengantin yang menyiapkan undangan sendiri.",
+      "didapat": [
+        "Versi digital dan versi cetak",
+        "Empat pilihan warna",
+        "Panduan mengganti teks"
+      ],
+      "aksi": {
+        "label": "Beli",
+        "url": "https://example.com/?karya=undangan-taman"
+      },
+      "kataKunci": [
+        "pernikahan",
+        "undangan digital",
+        "desain"
+      ],
+      "galeri": [
+        "undangan-2.webp",
+        "undangan-3.webp"
+      ]
+    },
+    {
+      "id": "satu-slide-satu-maksud",
+      "nama": "Satu Slide, Satu Maksud",
+      "ringkas": "Kelas menyusun presentasi yang mudah diikuti.",
+      "kategori": "kelas-konten",
+      "harga": 129000,
+      "kreator": "yusuf",
+      "rilis": "2026-11-03",
+      "unggulan": false,
+      "gambar": "slide.webp",
+      "masalah": "Slide penuh tulisan membuat pendengar membaca, bukan mendengarkan.",
+      "untuk": "Karyawan, guru, dan pemilik usaha yang sering presentasi.",
+      "didapat": [
+        "Lima pelajaran video",
+        "Delapan susunan slide",
+        "Latihan dengan contoh jawaban"
+      ],
+      "aksi": {
+        "label": "Beli",
+        "url": "https://example.com/?karya=satu-slide-satu-maksud"
+      },
+      "kataKunci": [
+        "presentasi",
+        "slide",
+        "kelas",
+        "powerpoint"
+      ],
+      "galeri": [
+        "slide-2.webp",
+        "slide-3.webp"
+      ]
+    }
+  ]
+}

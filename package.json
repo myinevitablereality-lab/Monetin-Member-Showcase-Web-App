@@ -1,0 +1,7 @@
+{
+  "name": "monetin-showcase",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node bangun.mjs" },
+  "engines": { "node": ">=20" }
+}
